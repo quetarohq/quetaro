@@ -42,7 +42,7 @@ jobs:
           go-version-file: go.mod
           cache: false
       - uses: hashicorp/setup-terraform@v4
-      - uses: golangci/golangci-lint-action@v9
+      - uses: golangci/golangci-lint-action@v10.0.0
       - run: make
       - run: terraform init && terraform apply -auto-approve
         working-directory: _etc/terraform
