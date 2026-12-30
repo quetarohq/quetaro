@@ -5,7 +5,7 @@ go 1.26.0
 require (
 	github.com/aws/aws-sdk-go-v2 v1.51.4
 	github.com/aws/aws-sdk-go-v2/config v1.34.5
-	github.com/aws/aws-sdk-go-v2/service/lambda v1.122.3
+	github.com/aws/aws-sdk-go-v2/service/lambda v1.122.4
 	github.com/aws/aws-sdk-go-v2/service/sqs v1.55.5
 	github.com/jackc/pgx/v5 v5.14.1
 	github.com/stretchr/testify v1.12.1
@@ -13,7 +13,7 @@ require (
 )
 
 require (
-	github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream v1.8.3 // indirect
+	github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream v1.8.4 // indirect
 	github.com/aws/aws-sdk-go-v2/internal/v4a v1.5.22 // indirect
 	github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding v1.13.34 // indirect
 	github.com/aws/aws-sdk-go-v2/service/signin v1.16.5 // indirect
